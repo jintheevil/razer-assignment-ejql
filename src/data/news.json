@@ -1,0 +1,14 @@
+[
+  {
+    "id": "news-1",
+    "headline": "News title 1",
+    "summary": "Some default text to fill some space, and something more so there is more text.",
+    "imageUrl": null
+  },
+  {
+    "id": "news-2",
+    "headline": "News title 2",
+    "summary": "Some default text to fill some space, and something more so there is more text.",
+    "imageUrl": null
+  }
+]
